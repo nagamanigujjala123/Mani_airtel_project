@@ -4,4 +4,8 @@ scikit-learn
 seaborn
 matplotlib
 joblib
+scikit-learn
+catboost
+xgboost
+Flask
 -e .
